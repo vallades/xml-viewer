@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+    <livros>
+        <livro id="1" categoria="ficção">
+            <titulo>O Senhor dos Anéis</titulo>
+            <autor>J.R.R. Tolkien</autor>
+            <ano>1954</ano>
+            <preco moeda="BRL">45.90</preco>
+            <disponivel>true</disponivel>
+        </livro>
+        <livro id="2" categoria="romance">
+            <titulo>Dom Casmurro</titulo>
+            <autor>Machado de Assis</autor>
+            <ano>1899</ano>
+            <preco moeda="BRL">25.50</preco>
+            <disponivel>true</disponivel>
+        </livro>
+        <livro id="3" categoria="técnico">
+            <titulo>Clean Code</titulo>
+            <autor>Robert C. Martin</autor>
+            <ano>2008</ano>
+            <preco moeda="BRL">89.90</preco>
+            <disponivel>false</disponivel>
+        </livro>
+    </livros>
+    <funcionarios>
+        <funcionario id="101">
+            <nome>Maria Silva</nome>
+            <cargo>Bibliotecária</cargo>
+            <salario>3500.00</salario>
+            <contato>
+                <email>maria@biblioteca.com</email>
+                <telefone>(11) 99999-9999</telefone>
+            </contato>
+        </funcionario>
+        <funcionario id="102">
+            <nome>João Santos</nome>
+            <cargo>Assistente</cargo>
+            <salario>2200.00</salario>
+            <contato>
+                <email>joao@biblioteca.com</email>
+                <telefone>(11) 88888-8888</telefone>
+            </contato>
+        </funcionario>
+    </funcionarios>
+</biblioteca>
